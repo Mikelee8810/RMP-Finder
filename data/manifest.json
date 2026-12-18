@@ -1,9 +1,9 @@
 {
-  "datasetVersion": 38,
+  "datasetVersion": 39,
   "schemaVersion": 1,
-  "generatedAt": "2026-11-19T13:15:47-05:00",
+  "generatedAt": "2026-12-18T10:44:53-05:00",
   "recordCount": 240,
-  "sha256": "51c5a431112d58c77500283d4c939fdc39b50597149a50837281b13abccd65da",
+  "sha256": "6418d739252fcb3274db00ec221808745332f5e0a661dbffd3334a5efea69a65",
   "datasetUrl": "https://raw.githubusercontent.com/Mikelee8810/RMP-Finder/main/data/restaurants.json",
   "minimumAppVersion": 10208,
   "sourceRevision": null,
